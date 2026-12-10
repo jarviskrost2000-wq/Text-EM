@@ -1,0 +1,12 @@
+R_TRAIN_DATA = "/content/drive/MyDrive/peyro_text_extraction_model/data/raw/synthetic/train"
+R_TEST_DATA = "/content/drive/MyDrive/peyro_text_extraction_model/data/raw/synthetic/test"
+P_TEST_DATA = "/content/drive/MyDrive/peyro_text_extraction_model/data/processed/synthetic/test/test.jsonl"
+P_TRAIN_DATA = "/content/drive/MyDrive/peyro_text_extraction_model/data/processed/synthetic/train/train.jsonl"
+EPOCHS = 3
+LEARNING_RATE = 0.0002
+BATCH_SIZE = 4
+MODEL = "unsloth/Qwen3-VL-4B-Instruct-unsloth-bnb-4bit"
+MSL = 2048
+MODEL_DIR = "/content/drive/MyDrive/peyro_text_extraction_model/model/base_model/Qwen3-VL-4B-Instruct"
+ADAPTER_DIR = "/content/drive/MyDrive/peyro_text_extraction_model/run/v1/adapter"
+CHECKPOINT_DIR = "/content/drive/MyDrive/peyro_text_extraction_model/run/v1/checkpoints"
