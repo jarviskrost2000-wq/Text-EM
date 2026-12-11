@@ -1,10 +1,10 @@
-from datasets import load_dataset
-from ..config import *
+from datasets import load_dataset as hf_load_dataset
+from ..config import P_TRAIN_DATA, P_TEST_DATA
 
 def load_dataset():
-    ds = load_dataset("json", data_files={
+    ds = hf_load_dataset("json", data_files={
         "train": P_TRAIN_DATA,
-        "test": P_TEST_DATA
+        "test": P_TEST_DATA,
     })
     print("data loaded")
     return ds

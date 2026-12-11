@@ -1,4 +1,8 @@
+import os
+from ..config import ADAPTER_DIR
+
 def save_adapter(model, tokenizer):
-    print("saving adapters")
-    model.save_pretrained(adapter_dir)
-    tokenizer.save_pretrained(adapter_dir)
+    os.makedirs(ADAPTER_DIR, exist_ok=True)
+    model.save_pretrained(ADAPTER_DIR)
+    tokenizer.save_pretrained(ADAPTER_DIR)
+    print(f"adapter saved to {ADAPTER_DIR}")
