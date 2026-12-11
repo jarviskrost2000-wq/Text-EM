@@ -1,3 +1,4 @@
-torch
 unsloth
-transformers
+huggingface_hub
+trl
+datasets
